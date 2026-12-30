@@ -19,7 +19,8 @@ Metadata only. No code, no API change, no behaviour change from 0.1.2.
 ### Fixed
 
 - The three version links at the end of this file. They named a fork without
-  tags and answered 404. 0.1.1 has no tag, so its link goes to crates.io.
+  tags and answered 404. 0.1.1 had no tag when 0.1.3 came out. It got one later
+  the same day.
 
 ## [0.1.2] - 2026-11-14
 
@@ -157,5 +158,5 @@ tool (binary `spdr`).
 
 [0.1.3]: https://github.com/Pactolus-Microelectronics/spdr/releases/tag/v0.1.3
 [0.1.2]: https://github.com/Pactolus-Microelectronics/spdr/releases/tag/v0.1.2
-[0.1.1]: https://crates.io/crates/spdr/0.1.1
+[0.1.1]: https://github.com/Pactolus-Microelectronics/spdr/releases/tag/v0.1.1
 [0.1.0]: https://github.com/Pactolus-Microelectronics/spdr/releases/tag/v0.1.0
