@@ -12,6 +12,11 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   `https://github.com/Pactolus-Microelectronics/spdr`, where the project is
   maintained. crates.io shows it from the next published version on.
 
+### Fixed
+
+- The three version links at the end of this file. They named a fork without
+  tags and answered 404. 0.1.1 has no tag, so its link goes to crates.io.
+
 ## [0.1.2] - 2026-11-14
 
 Quality and documentation pass over the shipped surface. No decoded-output
@@ -146,6 +151,6 @@ tool (binary `spdr`).
 - The tFAW >= 4 x tRRD_S ordering rule (tRRD_S is not in the decoded timing set).
 - A lint severity-threshold flag.
 
-[0.1.2]: https://github.com/The-Open-Memory-Initiative-OMI/spdr/releases/tag/v0.1.2
-[0.1.1]: https://github.com/The-Open-Memory-Initiative-OMI/spdr/releases/tag/v0.1.1
-[0.1.0]: https://github.com/The-Open-Memory-Initiative-OMI/spdr/releases/tag/v0.1.0
+[0.1.2]: https://github.com/Pactolus-Microelectronics/spdr/releases/tag/v0.1.2
+[0.1.1]: https://crates.io/crates/spdr/0.1.1
+[0.1.0]: https://github.com/Pactolus-Microelectronics/spdr/releases/tag/v0.1.0
