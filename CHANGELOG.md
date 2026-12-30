@@ -4,13 +4,17 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.1.3] - 2026-12-30
+
+Metadata only. No code, no API change, no behaviour change from 0.1.2.
 
 ### Changed
 
 - The `repository` address of both crates is now
   `https://github.com/Pactolus-Microelectronics/spdr`, where the project is
-  maintained. crates.io shows it from the next published version on.
+  maintained. Versions up to 0.1.2 name a fork that was kept so that old links
+  work.
+- `spdr-cli` now requires `spdr` 0.1.3, keeping the two in lockstep.
 
 ### Fixed
 
@@ -151,6 +155,7 @@ tool (binary `spdr`).
 - The tFAW >= 4 x tRRD_S ordering rule (tRRD_S is not in the decoded timing set).
 - A lint severity-threshold flag.
 
+[0.1.3]: https://github.com/Pactolus-Microelectronics/spdr/releases/tag/v0.1.3
 [0.1.2]: https://github.com/Pactolus-Microelectronics/spdr/releases/tag/v0.1.2
 [0.1.1]: https://crates.io/crates/spdr/0.1.1
 [0.1.0]: https://github.com/Pactolus-Microelectronics/spdr/releases/tag/v0.1.0
